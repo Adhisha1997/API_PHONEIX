@@ -5,5 +5,5 @@
 3. Install Newman -  **npm Newman instal**
 4. Install Newman reporter htmlextra-  npm install -g newman-reporter-htmlextra
 5. Run newman command:
-  ** newman run 'Phoenix.postman_collection.json' -e QA.postman_environment.json -r cli,htmlextra  --reporter-htmlextra-export newman/report.html           
-**
+   newman run 'Phoenix.postman_collection.json' -e QA.postman_environment.json -r cli,htmlextra  --reporter-htmlextra-export newman/report.html           
+
